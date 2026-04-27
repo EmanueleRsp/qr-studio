@@ -265,8 +265,11 @@ h2 {
 }
 
 canvas {
+  display: block;
+  margin: 0 auto;
   width: min(100%, 420px);
   height: auto;
+  max-width: 100%;
   border-radius: 18px;
   image-rendering: pixelated;
   background: white;
