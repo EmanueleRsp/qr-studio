@@ -1,0 +1,4 @@
+.venv/
+google_form_qr.png
+node_modules/
+dist/
